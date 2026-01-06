@@ -1,0 +1,19 @@
+current directory: /Users/purushottamrathore/Desktop/FIP/vendor/bundle/ruby/2.7.0/gems/nkf-0.2.0/ext/nkf
+/Users/purushottamrathore/.rvm/rubies/ruby-2.7.6/bin/ruby extconf.rb
+creating Makefile
+
+current directory: /Users/purushottamrathore/Desktop/FIP/vendor/bundle/ruby/2.7.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20240507-28169-14wsxg0 sitelibdir\=./.gem.20240507-28169-14wsxg0 clean
+
+current directory: /Users/purushottamrathore/Desktop/FIP/vendor/bundle/ruby/2.7.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20240507-28169-14wsxg0 sitelibdir\=./.gem.20240507-28169-14wsxg0
+compiling nkf.c
+linking shared-object nkf.bundle
+ld: warning: -multiply_defined is obsolete
+
+current directory: /Users/purushottamrathore/Desktop/FIP/vendor/bundle/ruby/2.7.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20240507-28169-14wsxg0 sitelibdir\=./.gem.20240507-28169-14wsxg0 install
+/opt/homebrew/opt/coreutils/bin/ginstall -c -m 0755 nkf.bundle ./.gem.20240507-28169-14wsxg0
+
+current directory: /Users/purushottamrathore/Desktop/FIP/vendor/bundle/ruby/2.7.0/gems/nkf-0.2.0/ext/nkf
+make DESTDIR\= sitearchdir\=./.gem.20240507-28169-14wsxg0 sitelibdir\=./.gem.20240507-28169-14wsxg0 clean
